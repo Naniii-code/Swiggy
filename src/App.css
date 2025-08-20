@@ -1,0 +1,106 @@
+.logo {
+  width: 120px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+}
+
+body {
+  background-color: white;
+}
+
+
+.navbarElements > ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.navbarElements > ul > li {
+  padding: 15px;
+  cursor: pointer;
+  font-family: "Gill Sans", sans-serif;
+}
+
+/* .navbarElements > ul > li:hover {
+  border: 1px solid lightgray;
+  border-radius: 10px;
+  background-color: lightgray;
+} */
+
+.images {
+  border: 1px solid none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.images:hover{
+  transform: scale(0.9);
+}
+
+.btn {
+  cursor: pointer;
+}
+
+.cardsContainer {
+  margin-left: 130px;
+  display: grid;
+  gap: 15px;
+}
+
+.shimmer-box {
+  width: 200px;
+  height: 200px;
+  border-radius: 5px;
+  background-color: gray;
+  position: relative;
+  overflow: hidden;
+  margin: 3px;
+}
+
+.shimmer-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -150px;
+  height: 100%;
+  width: 150px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    left: -150px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.searchbar{
+  display: flex;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+p{
+  font-family: "Gill Sans", sans-serif;
+}
+
+.scrollBtn{
+  background-color: tomato;
+}
+
+.scrollBtn:hover{
+   background-color: lightsalmon;
+}
+
+
